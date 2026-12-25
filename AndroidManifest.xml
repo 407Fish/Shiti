@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.potatofish.shiti" android:versionCode="10" android:versionName="1.9">
+<uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35"/>
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+
+<application android:label="拾题" android:icon="@drawable/icon" android:extractNativeLibs="true" android:allowBackup="false" android:usesCleartextTraffic="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<activity android:name=".Main" android:exported="true" android:windowSoftInputMode="adjustResize">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+<service android:name=".FloatService" android:foregroundServiceType="mediaProjection" android:exported="false"/>
+</application></manifest>

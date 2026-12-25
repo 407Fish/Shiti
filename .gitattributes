@@ -1,0 +1,5 @@
+* text=auto
+*.jar binary
+*.so binary
+*.onnx binary
+assets/keys.txt -text

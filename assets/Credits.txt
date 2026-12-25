@@ -1,0 +1,1 @@
+Modified in 1.6 to output ArgMax token IDs. PaddleOCR ch_PP-OCRv4 recognition model and dictionary via RapidOCR ONNX Runtime 1.4.4 (Apache 2.0). ONNX Runtime Android 1.20.0 (MIT).
